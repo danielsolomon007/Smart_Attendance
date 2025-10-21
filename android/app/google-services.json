@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "1093032658059",
+    "firebase_url": "https://smart-attendance-4e27e-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "smart-attendance-4e27e",
+    "storage_bucket": "smart-attendance-4e27e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1093032658059:android:ef6c0e80f389777688c08e",
+        "android_client_info": {
+          "package_name": "com.example.attendance_flutter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCxjU_3VKJFkZOPL83s1ktTSSML2Mwqbx4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
