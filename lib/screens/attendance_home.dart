@@ -124,7 +124,7 @@ class _AttendanceHomeState extends State<AttendanceHome> {
       return;
     }
 
-    final dates = Map<String, dynamic>.from(rootValue as Map);
+    final dates = Map<String, dynamic>.from(rootValue);
 
     for (final dateKey in dates.keys) {
       final dayObjRaw = dates[dateKey];
@@ -427,9 +427,9 @@ class _AttendanceHomeState extends State<AttendanceHome> {
       if (courseCode.isNotEmpty) courses[courseCode] = name;
     });
 
-    _courseCounts.keys.forEach((k) {
+    for (var k in _courseCounts.keys) {
       courses.putIfAbsent(k, () => k);
-    });
+    }
 
     final entries = courses.entries.toList();
 
