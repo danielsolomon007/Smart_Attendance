@@ -30,7 +30,7 @@ class DefaultFirebaseOptions {
         return windows;
       case TargetPlatform.linux:
         throw UnsupportedError(
-          'DefaultFirebaseOptions have not been configured for linux - '
+          'DefaultFirebaseOptions have not been configured for Linux — '
           'you can reconfigure this by running the FlutterFire CLI again.',
         );
       default:
@@ -40,54 +40,64 @@ class DefaultFirebaseOptions {
     }
   }
 
+  /// 🌐 Web configuration
   static const FirebaseOptions web = FirebaseOptions(
     apiKey: 'AIzaSyAXET6qbVDoaylVGk4-tw7qtFda-vuHO3A',
     appId: '1:1093032658059:web:b4052ba6e0bbf7a488c08e',
     messagingSenderId: '1093032658059',
     projectId: 'smart-attendance-4e27e',
     authDomain: 'smart-attendance-4e27e.firebaseapp.com',
-    databaseURL: 'https://smart-attendance-4e27e-default-rtdb.asia-southeast1.firebasedatabase.app',
-    storageBucket: 'smart-attendance-4e27e.firebasestorage.app',
+    databaseURL:
+        'https://smart-attendance-4e27e-default-rtdb.asia-southeast1.firebasedatabase.app',
+    storageBucket: 'smart-attendance-4e27e.appspot.com',
     measurementId: 'G-6KHKE1D7W9',
   );
 
+  /// 🤖 Android configuration
   static const FirebaseOptions android = FirebaseOptions(
     apiKey: 'AIzaSyCxjU_3VKJFkZOPL83s1ktTSSML2Mwqbx4',
     appId: '1:1093032658059:android:ef6c0e80f389777688c08e',
     messagingSenderId: '1093032658059',
     projectId: 'smart-attendance-4e27e',
-    databaseURL: 'https://smart-attendance-4e27e-default-rtdb.asia-southeast1.firebasedatabase.app',
-    storageBucket: 'smart-attendance-4e27e.firebasestorage.app',
+    databaseURL:
+        'https://smart-attendance-4e27e-default-rtdb.asia-southeast1.firebasedatabase.app',
+    storageBucket: 'smart-attendance-4e27e.appspot.com',
   );
 
+  /// 🍎 iOS configuration
   static const FirebaseOptions ios = FirebaseOptions(
     apiKey: 'AIzaSyD-uQx-JzjcRu3mgK008nZwvBuOlu9CIwM',
     appId: '1:1093032658059:ios:7e8aa37521d328bc88c08e',
     messagingSenderId: '1093032658059',
     projectId: 'smart-attendance-4e27e',
-    databaseURL: 'https://smart-attendance-4e27e-default-rtdb.asia-southeast1.firebasedatabase.app',
-    storageBucket: 'smart-attendance-4e27e.firebasestorage.app',
+    databaseURL:
+        'https://smart-attendance-4e27e-default-rtdb.asia-southeast1.firebasedatabase.app',
+    storageBucket: 'smart-attendance-4e27e.appspot.com',
     iosBundleId: 'com.example.attendanceFlutter',
   );
 
+  /// 🍏 macOS configuration
   static const FirebaseOptions macos = FirebaseOptions(
     apiKey: 'AIzaSyD-uQx-JzjcRu3mgK008nZwvBuOlu9CIwM',
     appId: '1:1093032658059:ios:7e8aa37521d328bc88c08e',
     messagingSenderId: '1093032658059',
     projectId: 'smart-attendance-4e27e',
-    databaseURL: 'https://smart-attendance-4e27e-default-rtdb.asia-southeast1.firebasedatabase.app',
-    storageBucket: 'smart-attendance-4e27e.firebasestorage.app',
+    databaseURL:
+        'https://smart-attendance-4e27e-default-rtdb.asia-southeast1.firebasedatabase.app',
+    storageBucket: 'smart-attendance-4e27e.appspot.com',
     iosBundleId: 'com.example.attendanceFlutter',
   );
 
+  /// 🪟 Windows configuration
   static const FirebaseOptions windows = FirebaseOptions(
     apiKey: 'AIzaSyAXET6qbVDoaylVGk4-tw7qtFda-vuHO3A',
     appId: '1:1093032658059:web:fb5a32f88209143888c08e',
     messagingSenderId: '1093032658059',
     projectId: 'smart-attendance-4e27e',
     authDomain: 'smart-attendance-4e27e.firebaseapp.com',
-    databaseURL: 'https://smart-attendance-4e27e-default-rtdb.asia-southeast1.firebasedatabase.app',
-    storageBucket: 'smart-attendance-4e27e.firebasestorage.app',
+    databaseURL:
+        'https://smart-attendance-4e27e-default-rtdb.asia-southeast1.firebasedatabase.app',
+    storageBucket: 'smart-attendance-4e27e.appspot.com',
     measurementId: 'G-HPBZJTJGBV',
   );
 }

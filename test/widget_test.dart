@@ -13,7 +13,7 @@ import 'package:attendance_flutter/main.dart';
 void main() {
   testWidgets('Counter increments smoke test', (WidgetTester tester) async {
     // Build our app and trigger a frame.
-    await tester.pumpWidget(const SmartAttendance());
+    await tester.pumpWidget(const SmartAttendanceApp());
 
 
     // Verify that our counter starts at 0.

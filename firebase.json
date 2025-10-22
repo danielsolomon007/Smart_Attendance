@@ -1,1 +1,38 @@
-{"flutter":{"platforms":{"android":{"default":{"projectId":"smart-attendance-4e27e","appId":"1:1093032658059:android:ef6c0e80f389777688c08e","fileOutput":"android/app/google-services.json"}},"dart":{"lib/firebase_options.dart":{"projectId":"smart-attendance-4e27e","configurations":{"android":"1:1093032658059:android:ef6c0e80f389777688c08e","ios":"1:1093032658059:ios:7e8aa37521d328bc88c08e","macos":"1:1093032658059:ios:7e8aa37521d328bc88c08e","web":"1:1093032658059:web:b4052ba6e0bbf7a488c08e","windows":"1:1093032658059:web:fb5a32f88209143888c08e"}}}}}}
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "smart-attendance-4e27e",
+          "appId": "1:1093032658059:android:ef6c0e80f389777688c08e",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "smart-attendance-4e27e",
+          "configurations": {
+            "android": "1:1093032658059:android:ef6c0e80f389777688c08e",
+            "ios": "1:1093032658059:ios:7e8aa37521d328bc88c08e",
+            "macos": "1:1093032658059:ios:7e8aa37521d328bc88c08e",
+            "web": "1:1093032658059:web:b4052ba6e0bbf7a488c08e",
+            "windows": "1:1093032658059:web:fb5a32f88209143888c08e"
+          }
+        }
+      }
+    }
+  },
+  "functions": [
+    {
+      "source": "functions",
+      "codebase": "default",
+      "ignore": [
+        "node_modules",
+        ".git",
+        "firebase-debug.log",
+        "firebase-debug.*.log",
+        "*.local"
+      ]
+    }
+  ]
+}

@@ -5,23 +5,34 @@ import 'screens/login_page.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
-  await Firebase.initializeApp(
-    options: DefaultFirebaseOptions.currentPlatform,
-  );
-  runApp(const SmartAttendance());
+
+  // ✅ Safe guard against re-initialization
+  try {
+    if (Firebase.apps.isEmpty) {
+      await Firebase.initializeApp(
+        options: DefaultFirebaseOptions.currentPlatform,
+      );
+      debugPrint("✅ Firebase initialized once");
+    } else {
+      Firebase.app();
+      debugPrint("⚠️ Firebase already initialized, reusing existing app");
+    }
+  } catch (e) {
+    debugPrint("⚠️ Firebase init caught duplicate: $e");
+  }
+
+  runApp(const SmartAttendanceApp());
 }
 
-class SmartAttendance extends StatelessWidget {
-  const SmartAttendance({super.key});
+class SmartAttendanceApp extends StatelessWidget {
+  const SmartAttendanceApp({super.key});
 
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
       title: 'Smart Attendance',
       debugShowCheckedModeBanner: false,
-      theme: ThemeData(
-        primarySwatch: Colors.indigo,
-      ),
+      theme: ThemeData(primarySwatch: Colors.indigo),
       home: const LoginPage(),
     );
   }

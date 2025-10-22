@@ -1,3 +1,4 @@
+// lib/screens/admin_dashboard.dart
 import 'package:flutter/material.dart';
 
 class AdminDashboard extends StatelessWidget {
@@ -8,10 +9,10 @@ class AdminDashboard extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(title: Text("Admin Panel - $name")),
-      body: const Center(
-        child: Text(
-          "Here admin can view all student attendance",
-          style: TextStyle(fontSize: 18),
+      body: Center(
+        child: Padding(
+          padding: const EdgeInsets.all(16.0),
+          child: Text("Admin Dashboard\n$name", textAlign: TextAlign.center, style: const TextStyle(fontSize: 18)),
         ),
       ),
     );
